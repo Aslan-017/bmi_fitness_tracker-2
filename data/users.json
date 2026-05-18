@@ -1,0 +1,14 @@
+{
+    "Aslan Ulasbek": {
+        "name": "Aslan Ulasbek",
+        "age": 17,
+        "height_cm": 181.0,
+        "gender": "male"
+    },
+    "Sultonbek Ibrokhimov": {
+        "name": "Sultonbek Ibrokhimov",
+        "age": 18,
+        "height_cm": 180.0,
+        "gender": "male"
+    }
+}
